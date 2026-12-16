@@ -1,0 +1,4 @@
+warehouse_id,warehouse_name,region,capacity_units
+WH01,Central DC,Central,16000
+WH02,North Hub,North,10000
+WH03,South Hub,South,6500

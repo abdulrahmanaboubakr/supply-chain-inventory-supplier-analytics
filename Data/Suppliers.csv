@@ -1,0 +1,13 @@
+supplier_id,supplier_name,country,contracted_lead_time_days,payment_terms_days
+SUP01,Apex Components,China,28,30
+SUP02,BlueRiver Trading,Turkey,18,60
+SUP03,Crescent Industrial,Egypt,7,45
+SUP04,Delta Source Co,India,24,45
+SUP05,Evergreen Supply,Germany,21,45
+SUP06,Falcon Manufacturing,Vietnam,30,60
+SUP07,Granite Works,Italy,19,30
+SUP08,Harbor Goods,UAE,12,60
+SUP09,Ionix Electronics,China,35,30
+SUP10,Juniper Packaging,Egypt,6,30
+SUP11,Keystone Partners,Turkey,16,45
+SUP12,Lumen Products,India,26,60
